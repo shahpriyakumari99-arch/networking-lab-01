@@ -115,17 +115,3 @@ curl -I https://example.com
 
 ---
 
-## LinkedIn Post (Optional Share)
-
-> **Lab 01 — Network Traffic Analysis with Wireshark**
->
-> Today I captured and analyzed real network traffic on my local LAN using Wireshark:
->
-> - **ARP** — confirmed IP → MAC resolution (broadcast request, unicast reply)
-> - **TCP Three-Way Handshake** — `SYN → SYN-ACK → ACK`, plus graceful teardown (`FIN → ACK → FIN → ACK`)
-> - **Ethernet Layer Proof** — destination MAC was the router's MAC because the server was on a different network, while the destination IP stayed the same end-to-end
->
-> **Tools:** Wireshark, `ifconfig`, `ip route`, `curl`
->
-> Building my SOC foundation one lab at a time.
-> `#cybersecurity #networking #SOC #Wireshark #TCP #ARP`
