@@ -24,7 +24,8 @@ Capture and analyze live network traffic using Wireshark to verify:
 | **Tools Used** | Wireshark, `ifconfig`, `ip route`, `curl` |
 
 ### Interface & Routing Verification
-![ifconfig and ip route](screenshots/01-ifconfig-iproute.png)
+![ifconfig output](screenshots/01a-ifconfig.png)
+![ip route output](screenshots/01b-iproute.png)
 
 *Command outputs confirm `eth0` is on `192.168.0.0/24` with default gateway `192.168.0.1`.*
 
